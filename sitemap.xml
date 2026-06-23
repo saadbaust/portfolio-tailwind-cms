@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Only indexable pages belong here. gallery.html is intentionally omitted
+       so it stays out of search engines (see robots.txt + its noindex tag).
+       Keep <lastmod> in sync with "dateModified" in index.html's JSON-LD. -->
+  <url>
+    <loc>https://saadbaust.github.io/</loc>
+    <lastmod>2026-06-22</lastmod>
+    <image:image>
+      <image:loc>https://saadbaust.github.io/images/saadahmed.png</image:loc>
+      <image:title>Saad Ahmed — Lecturer at the Department of CSE, BAUST</image:title>
+      <image:caption>Profile photo of Saad Ahmed, Lecturer and Researcher at BAUST.</image:caption>
+    </image:image>
+  </url>
+
+</urlset>
